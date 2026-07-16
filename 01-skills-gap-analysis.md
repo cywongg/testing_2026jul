@@ -1,4 +1,4 @@
-# Skills Gap Analysis — Joey Wong
+# Skills Gap Analysis 
 
 **Benchmark roles:**
 - **Near-term (4 weeks):** Cubist Systematic Strategies — Research Technology Support / Quant Developer (HK)
