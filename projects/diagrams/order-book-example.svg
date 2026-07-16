@@ -1,0 +1,54 @@
+<svg viewBox="0 0 880 500" xmlns="http://www.w3.org/2000/svg" role="img" font-family="system-ui, sans-serif">
+  <title>A tiny order book with real numbers</title>
+  <desc>Five price levels shown as rows of a ladder. Asks at 10.06 and 10.05, bids at 10.03 and 10.02. Each row holds a queue of orders in arrival order. A hash map index on the right points directly at order number 8 inside the 10.02 row, showing how cancel finds it without searching.</desc>
+  <rect x="0" y="0" width="880" height="500" fill="#ffffff"/>
+
+  <text x="24" y="34" font-size="15" font-weight="700" fill="#222">The book = a price ladder. One row = one "Level".</text>
+
+  <text x="24" y="78" font-size="13" font-weight="700" fill="#222">ASKS — people selling (lowest price on top of bids)</text>
+
+  <rect x="24" y="92" width="560" height="56" rx="8" fill="none" stroke="#999" stroke-width="1.5"/>
+  <text x="80" y="125" text-anchor="middle" font-size="14" font-weight="700" fill="#222">10.06</text>
+  <line x1="130" y1="98" x2="130" y2="142" stroke="#999" stroke-width="1"/>
+  <rect x="150" y="104" width="130" height="34" rx="6" fill="none" stroke="#666" stroke-width="1.2"/>
+  <text x="215" y="126" text-anchor="middle" font-size="12.5" fill="#666">#3 · sell 100</text>
+
+  <rect x="24" y="156" width="560" height="56" rx="8" fill="none" stroke="#999" stroke-width="1.5"/>
+  <text x="80" y="189" text-anchor="middle" font-size="14" font-weight="700" fill="#222">10.05</text>
+  <line x1="130" y1="162" x2="130" y2="206" stroke="#999" stroke-width="1"/>
+  <rect x="150" y="168" width="130" height="34" rx="6" fill="none" stroke="#666" stroke-width="1.2"/>
+  <text x="215" y="190" text-anchor="middle" font-size="12.5" fill="#666">#7 · sell 50</text>
+  <rect x="296" y="168" width="130" height="34" rx="6" fill="none" stroke="#666" stroke-width="1.2"/>
+  <text x="361" y="190" text-anchor="middle" font-size="12.5" fill="#666">#9 · sell 30</text>
+  <text x="470" y="190" font-size="11.5" fill="#666">← #7 arrived first, fills first</text>
+
+  <text x="304" y="240" text-anchor="middle" font-size="12" font-style="italic" fill="#666">— the spread: no orders between 10.03 and 10.05 —</text>
+
+  <text x="24" y="272" font-size="13" font-weight="700" fill="#222">BIDS — people buying (highest price on top)</text>
+
+  <rect x="24" y="286" width="560" height="56" rx="8" fill="none" stroke="#999" stroke-width="1.5"/>
+  <text x="80" y="319" text-anchor="middle" font-size="14" font-weight="700" fill="#222">10.03</text>
+  <line x1="130" y1="292" x2="130" y2="336" stroke="#999" stroke-width="1"/>
+  <rect x="150" y="298" width="130" height="34" rx="6" fill="none" stroke="#666" stroke-width="1.2"/>
+  <text x="215" y="320" text-anchor="middle" font-size="12.5" fill="#666">#2 · buy 40</text>
+
+  <rect x="24" y="350" width="560" height="56" rx="8" fill="none" stroke="#999" stroke-width="1.5"/>
+  <text x="80" y="383" text-anchor="middle" font-size="14" font-weight="700" fill="#222">10.02</text>
+  <line x1="130" y1="356" x2="130" y2="400" stroke="#999" stroke-width="1"/>
+  <rect x="150" y="362" width="130" height="34" rx="6" fill="none" stroke="#666" stroke-width="1.2"/>
+  <text x="215" y="384" text-anchor="middle" font-size="12.5" fill="#666">#5 · buy 200</text>
+  <rect x="296" y="362" width="130" height="34" rx="6" fill="none" stroke="#5a4fcf" stroke-width="2"/>
+  <text x="361" y="384" text-anchor="middle" font-size="12.5" font-weight="600" fill="#5a4fcf">#8 · buy 60</text>
+
+  <rect x="620" y="286" width="236" height="120" rx="8" fill="none" stroke="#5a4fcf" stroke-width="1.5"/>
+  <text x="738" y="312" text-anchor="middle" font-size="13" font-weight="700" fill="#222">Order ID index (HashMap)</text>
+  <text x="738" y="336" text-anchor="middle" font-size="12" fill="#666">#8 → bid side, price 10.02,</text>
+  <text x="738" y="354" text-anchor="middle" font-size="12" fill="#666">2nd node in that queue</text>
+  <text x="738" y="382" text-anchor="middle" font-size="12" font-weight="600" fill="#5a4fcf">"cancel #8" jumps here</text>
+
+  <path d="M 620 380 C 520 420, 460 410, 430 396" fill="none" stroke="#5a4fcf" stroke-width="1.8"/>
+  <path d="M 430 396 l 12 0 l -6 10 z" fill="#5a4fcf"/>
+
+  <text x="24" y="450" font-size="12.5" fill="#666">Level = one row (all orders at one price). Best ask = 10.05, best bid = 10.03.</text>
+  <text x="24" y="472" font-size="12.5" fill="#666">Without the index, "cancel #8" must search every row and every queue to find it.</text>
+</svg>
