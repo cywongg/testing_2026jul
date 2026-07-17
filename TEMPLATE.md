@@ -1,0 +1,29 @@
+# Week of YYYY-MM-DD
+
+## Last week's plan vs. what happened (2 min — do this FIRST)
+- What I planned: …
+- What actually happened / what I actually did: …
+- One lesson (→ promote to rules.md if it's a rule): …
+
+## Market view this week
+- Big picture (indices, sectors rotating, key levels): …
+- Am I leaning risk-on or risk-off, and why (one sentence): …
+
+## Positions review
+- For each open position: thesis still valid? stop/target still right? (pull from iJournal)
+
+## Watchlist for the week (max 5)
+| Ticker | Setup (name from rules.md) | Entry condition (exact) | Stop | Risk $ |
+|---|---|---|---|---|
+| | | | | |
+
+## Watch for this week (make each one digital as you write it)
+- Price levels → set as TradingView alerts NOW (list them here once set): …
+- Dated events (FOMC / CPI / earnings for holdings) → put in calendar NOW: …
+- Conditional watches (the only ones that stay on paper — check in daily scan): …
+
+## Focus for the week
+- One process goal (e.g. "place every order with stop attached", not a P&L number): …
+
+## Notes-to-digital batch
+- [ ] Handwritten notes from this week's video converted to rules.md / cards.md
